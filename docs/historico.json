@@ -386,6 +386,15 @@
    "latency_ms": 146.7,
    "error": "",
    "checked_at": "2026-12-05T15:03:34+00:00"
+  },
+  {
+   "name": "Portfólio",
+   "url": "https://arthurentsev.vercel.app/",
+   "up": true,
+   "status": 200,
+   "latency_ms": 455.7,
+   "error": "",
+   "checked_at": "2026-12-05T23:43:46+00:00"
   }
  ],
  "LynowWorlds": [
@@ -775,6 +784,15 @@
    "latency_ms": 147.3,
    "error": "",
    "checked_at": "2026-12-05T15:03:34+00:00"
+  },
+  {
+   "name": "LynowWorlds",
+   "url": "https://lynow-worlds.vercel.app/",
+   "up": true,
+   "status": 200,
+   "latency_ms": 329.2,
+   "error": "",
+   "checked_at": "2026-12-05T23:43:46+00:00"
   }
  ],
  "LynowMic": [
@@ -1164,6 +1182,15 @@
    "latency_ms": 149.3,
    "error": "",
    "checked_at": "2026-12-05T15:03:34+00:00"
+  },
+  {
+   "name": "LynowMic",
+   "url": "https://lynowmic.vercel.app/",
+   "up": true,
+   "status": 200,
+   "latency_ms": 445.2,
+   "error": "",
+   "checked_at": "2026-12-05T23:43:46+00:00"
   }
  ],
  "GitHub": [
@@ -1553,6 +1580,15 @@
    "latency_ms": 636.4,
    "error": "",
    "checked_at": "2026-12-05T15:03:34+00:00"
+  },
+  {
+   "name": "GitHub",
+   "url": "https://github.com/arthurlynow098",
+   "up": true,
+   "status": 200,
+   "latency_ms": 434.6,
+   "error": "",
+   "checked_at": "2026-12-05T23:43:46+00:00"
   }
  ]
 }
